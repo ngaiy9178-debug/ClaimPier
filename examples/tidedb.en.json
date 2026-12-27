@@ -1,0 +1,8 @@
+{
+  "answer": "TideDB can run vector searches offline [1]. The free plan includes 8,000 queries per month [2]. The project uses the Apache 2.0 license [2]. TideDB offers 24/7 phone support [3]. Users can export their data as JSON [1].",
+  "sources": [
+    {"id": "1", "title": "TideDB product manual", "text": "TideDB is a vector database for developers. TideDB can perform vector searches without an internet connection. Users can export their data to a JSON file."},
+    {"id": "2", "title": "Plans and usage", "text": "The free plan includes 5,000 queries per month. The professional plan is billed by usage."},
+    {"id": "3", "title": "Open source and community", "text": "The project uses the Apache 2.0 license. Users can post questions on the community forum."}
+  ]
+}

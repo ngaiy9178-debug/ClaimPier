@@ -1,0 +1,707 @@
+{
+  "model": "rules",
+  "split": "check",
+  "labels": [
+    "supported",
+    "contradicted",
+    "insufficient"
+  ],
+  "all": {
+    "cases": 72,
+    "correct": 32,
+    "false_support": 0,
+    "macro_f1": 0.3723,
+    "by_label": {
+      "supported": {
+        "precision": 1.0,
+        "recall": 0.1667,
+        "f1": 0.2857
+      },
+      "contradicted": {
+        "precision": 1.0,
+        "recall": 0.1667,
+        "f1": 0.2857
+      },
+      "insufficient": {
+        "precision": 0.375,
+        "recall": 1.0,
+        "f1": 0.5455
+      }
+    },
+    "confusion": [
+      [
+        4,
+        0,
+        20
+      ],
+      [
+        0,
+        4,
+        20
+      ],
+      [
+        0,
+        0,
+        24
+      ]
+    ]
+  },
+  "en": {
+    "cases": 36,
+    "correct": 16,
+    "false_support": 0,
+    "macro_f1": 0.3723,
+    "by_label": {
+      "supported": {
+        "precision": 1.0,
+        "recall": 0.1667,
+        "f1": 0.2857
+      },
+      "contradicted": {
+        "precision": 1.0,
+        "recall": 0.1667,
+        "f1": 0.2857
+      },
+      "insufficient": {
+        "precision": 0.375,
+        "recall": 1.0,
+        "f1": 0.5455
+      }
+    },
+    "confusion": [
+      [
+        2,
+        0,
+        10
+      ],
+      [
+        0,
+        2,
+        10
+      ],
+      [
+        0,
+        0,
+        12
+      ]
+    ]
+  },
+  "zh": {
+    "cases": 36,
+    "correct": 16,
+    "false_support": 0,
+    "macro_f1": 0.3723,
+    "by_label": {
+      "supported": {
+        "precision": 1.0,
+        "recall": 0.1667,
+        "f1": 0.2857
+      },
+      "contradicted": {
+        "precision": 1.0,
+        "recall": 0.1667,
+        "f1": 0.2857
+      },
+      "insufficient": {
+        "precision": 0.375,
+        "recall": 1.0,
+        "f1": 0.5455
+      }
+    },
+    "confusion": [
+      [
+        2,
+        0,
+        10
+      ],
+      [
+        0,
+        2,
+        10
+      ],
+      [
+        0,
+        0,
+        12
+      ]
+    ]
+  },
+  "rows": [
+    {
+      "id": "en-01",
+      "lang": "en",
+      "expected": "supported",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "zh-01",
+      "lang": "zh",
+      "expected": "supported",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "en-02",
+      "lang": "en",
+      "expected": "supported",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "zh-02",
+      "lang": "zh",
+      "expected": "supported",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "en-03",
+      "lang": "en",
+      "expected": "supported",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "zh-03",
+      "lang": "zh",
+      "expected": "supported",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "en-04",
+      "lang": "en",
+      "expected": "supported",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "zh-04",
+      "lang": "zh",
+      "expected": "supported",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "en-05",
+      "lang": "en",
+      "expected": "supported",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "zh-05",
+      "lang": "zh",
+      "expected": "supported",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "en-06",
+      "lang": "en",
+      "expected": "supported",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "zh-06",
+      "lang": "zh",
+      "expected": "supported",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "en-07",
+      "lang": "en",
+      "expected": "supported",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "zh-07",
+      "lang": "zh",
+      "expected": "supported",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "en-08",
+      "lang": "en",
+      "expected": "supported",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "zh-08",
+      "lang": "zh",
+      "expected": "supported",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "en-09",
+      "lang": "en",
+      "expected": "supported",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "zh-09",
+      "lang": "zh",
+      "expected": "supported",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "en-10",
+      "lang": "en",
+      "expected": "supported",
+      "actual": "supported",
+      "reason": "exact",
+      "scores": null
+    },
+    {
+      "id": "zh-10",
+      "lang": "zh",
+      "expected": "supported",
+      "actual": "supported",
+      "reason": "exact",
+      "scores": null
+    },
+    {
+      "id": "en-11",
+      "lang": "en",
+      "expected": "supported",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "zh-11",
+      "lang": "zh",
+      "expected": "supported",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "en-12",
+      "lang": "en",
+      "expected": "supported",
+      "actual": "supported",
+      "reason": "exact",
+      "scores": null
+    },
+    {
+      "id": "zh-12",
+      "lang": "zh",
+      "expected": "supported",
+      "actual": "supported",
+      "reason": "exact",
+      "scores": null
+    },
+    {
+      "id": "en-13",
+      "lang": "en",
+      "expected": "contradicted",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "zh-13",
+      "lang": "zh",
+      "expected": "contradicted",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "en-14",
+      "lang": "en",
+      "expected": "contradicted",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "zh-14",
+      "lang": "zh",
+      "expected": "contradicted",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "en-15",
+      "lang": "en",
+      "expected": "contradicted",
+      "actual": "contradicted",
+      "reason": "numeric_change",
+      "scores": null
+    },
+    {
+      "id": "zh-15",
+      "lang": "zh",
+      "expected": "contradicted",
+      "actual": "contradicted",
+      "reason": "numeric_change",
+      "scores": null
+    },
+    {
+      "id": "en-16",
+      "lang": "en",
+      "expected": "contradicted",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "zh-16",
+      "lang": "zh",
+      "expected": "contradicted",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "en-17",
+      "lang": "en",
+      "expected": "contradicted",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "zh-17",
+      "lang": "zh",
+      "expected": "contradicted",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "en-18",
+      "lang": "en",
+      "expected": "contradicted",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "zh-18",
+      "lang": "zh",
+      "expected": "contradicted",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "en-19",
+      "lang": "en",
+      "expected": "contradicted",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "zh-19",
+      "lang": "zh",
+      "expected": "contradicted",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "en-20",
+      "lang": "en",
+      "expected": "contradicted",
+      "actual": "contradicted",
+      "reason": "numeric_change",
+      "scores": null
+    },
+    {
+      "id": "zh-20",
+      "lang": "zh",
+      "expected": "contradicted",
+      "actual": "contradicted",
+      "reason": "numeric_change",
+      "scores": null
+    },
+    {
+      "id": "en-21",
+      "lang": "en",
+      "expected": "contradicted",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "zh-21",
+      "lang": "zh",
+      "expected": "contradicted",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "en-22",
+      "lang": "en",
+      "expected": "contradicted",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "zh-22",
+      "lang": "zh",
+      "expected": "contradicted",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "en-23",
+      "lang": "en",
+      "expected": "contradicted",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "zh-23",
+      "lang": "zh",
+      "expected": "contradicted",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "en-24",
+      "lang": "en",
+      "expected": "contradicted",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "zh-24",
+      "lang": "zh",
+      "expected": "contradicted",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "en-25",
+      "lang": "en",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "zh-25",
+      "lang": "zh",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "en-26",
+      "lang": "en",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "zh-26",
+      "lang": "zh",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "en-27",
+      "lang": "en",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "zh-27",
+      "lang": "zh",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "en-28",
+      "lang": "en",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "zh-28",
+      "lang": "zh",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "en-29",
+      "lang": "en",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "zh-29",
+      "lang": "zh",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "en-30",
+      "lang": "en",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "zh-30",
+      "lang": "zh",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "en-31",
+      "lang": "en",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "zh-31",
+      "lang": "zh",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "en-32",
+      "lang": "en",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "zh-32",
+      "lang": "zh",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "en-33",
+      "lang": "en",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "zh-33",
+      "lang": "zh",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "en-34",
+      "lang": "en",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "zh-34",
+      "lang": "zh",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "en-35",
+      "lang": "en",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "zh-35",
+      "lang": "zh",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "en-36",
+      "lang": "en",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    },
+    {
+      "id": "zh-36",
+      "lang": "zh",
+      "expected": "insufficient",
+      "actual": "insufficient",
+      "reason": "rules_only",
+      "scores": null
+    }
+  ]
+}

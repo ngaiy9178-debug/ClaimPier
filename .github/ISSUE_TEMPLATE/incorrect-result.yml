@@ -1,0 +1,31 @@
+name: Incorrect verdict or citation
+description: Share a minimal, fictional example that reproduces a grounding or attribution error.
+title: "[Audit] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please replace names, identifiers and confidential content with invented examples.
+        Do not attach sensitive source documents, private logs or access tokens.
+  - type: textarea
+    id: case
+    attributes:
+      label: Minimal case
+      description: Paste a JSON input with an answer and at least one source.
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual verdict and attribution
+      description: Include the selected model, revision and ClaimPier version if available.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+      description: Identify the passage that supports your interpretation.
+    validations:
+      required: true

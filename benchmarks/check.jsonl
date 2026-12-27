@@ -1,0 +1,72 @@
+{"id":"en-01","lang":"en","premise":"At dawn the train departs from the central station.","claim":"The train leaves the central station at dawn.","label":"supported"}
+{"id":"zh-01","lang":"zh","premise":"列车在清晨从中央车站发车。","claim":"列车清晨从中央车站出发。","label":"supported"}
+{"id":"en-02","lang":"en","premise":"The town library lends books and magazines.","claim":"Magazines can be borrowed from the town library.","label":"supported"}
+{"id":"zh-02","lang":"zh","premise":"镇图书馆出借图书和杂志。","claim":"镇图书馆可以借阅杂志。","label":"supported"}
+{"id":"en-03","lang":"en","premise":"All event tickets are digital.","claim":"The event uses electronic tickets.","label":"supported"}
+{"id":"zh-03","lang":"zh","premise":"这场活动的门票全部为电子票。","claim":"本次活动采用电子门票。","label":"supported"}
+{"id":"en-04","lang":"en","premise":"No deposit is required to rent a locker.","claim":"You can get a locker without paying a deposit.","label":"supported"}
+{"id":"zh-04","lang":"zh","premise":"租用储物柜无需押金。","claim":"不交押金也可以租用储物柜。","label":"supported"}
+{"id":"en-05","lang":"en","premise":"The software is distributed under the MIT license.","claim":"The software uses the MIT license.","label":"supported"}
+{"id":"zh-05","lang":"zh","premise":"此软件根据 MIT 许可证分发。","claim":"该软件采用 MIT 许可证。","label":"supported"}
+{"id":"en-06","lang":"en","premise":"The building has a lift.","claim":"The building has an elevator.","label":"supported"}
+{"id":"zh-06","lang":"zh","premise":"这栋楼设有电梯。","claim":"大楼内有电梯。","label":"supported"}
+{"id":"en-07","lang":"en","premise":"Employees can request reimbursement through the portal.","claim":"The portal accepts reimbursement requests from employees.","label":"supported"}
+{"id":"zh-07","lang":"zh","premise":"员工可以在门户网站提交报销申请。","claim":"门户网站接受员工的报销申请。","label":"supported"}
+{"id":"en-08","lang":"en","premise":"Both rail passes and bus passes expire on Friday.","claim":"Rail passes expire on Friday.","label":"supported"}
+{"id":"zh-08","lang":"zh","premise":"火车通票和公交通票均在周五到期。","claim":"火车通票于周五到期。","label":"supported"}
+{"id":"en-09","lang":"en","premise":"Tickets go on sale at noon.","claim":"Sales of tickets start at midday.","label":"supported"}
+{"id":"zh-09","lang":"zh","premise":"门票在正午开始发售。","claim":"中午开始售票。","label":"supported"}
+{"id":"en-10","lang":"en","premise":"The kitchen closes at 9 pm every day.","claim":"The kitchen closes at 9 pm every day.","label":"supported"}
+{"id":"zh-10","lang":"zh","premise":"厨房每天晚上 9 点停止营业。","claim":"厨房每天晚上 9 点停止营业。","label":"supported"}
+{"id":"en-11","lang":"en","premise":"Downloads are limited to 3 files per request.","claim":"Each download request allows up to 3 files.","label":"supported"}
+{"id":"zh-11","lang":"zh","premise":"每次下载请求最多允许 3 个文件。","claim":"一次请求可下载至多 3 个文件。","label":"supported"}
+{"id":"en-12","lang":"en","premise":"The bag contains 2,000 beads.","claim":"The bag contains 2000 beads.","label":"supported"}
+{"id":"zh-12","lang":"zh","premise":"袋子里有 2,000 颗珠子。","claim":"袋子里有 2000 颗珠子。","label":"supported"}
+{"id":"en-13","lang":"en","premise":"The north entrance is permanently closed.","claim":"The north entrance is open every day.","label":"contradicted"}
+{"id":"zh-13","lang":"zh","premise":"北门已永久关闭。","claim":"北门每天开放。","label":"contradicted"}
+{"id":"en-14","lang":"en","premise":"Reservations must be made in person.","claim":"Reservations can only be made by phone.","label":"contradicted"}
+{"id":"zh-14","lang":"zh","premise":"预约必须本人到场办理。","claim":"预约只能通过电话办理。","label":"contradicted"}
+{"id":"en-15","lang":"en","premise":"The trial lasts 14 days.","claim":"The trial lasts 21 days.","label":"contradicted"}
+{"id":"zh-15","lang":"zh","premise":"试用期为 14 天。","claim":"试用期为 21 天。","label":"contradicted"}
+{"id":"en-16","lang":"en","premise":"Only staff may use the service elevator.","claim":"All visitors may use the service elevator.","label":"contradicted"}
+{"id":"zh-16","lang":"zh","premise":"货梯仅限员工使用。","claim":"所有访客都可以使用货梯。","label":"contradicted"}
+{"id":"en-17","lang":"en","premise":"The town has no railway station.","claim":"There is a railway station in the town.","label":"contradicted"}
+{"id":"zh-17","lang":"zh","premise":"这个小镇没有火车站。","claim":"这个小镇有一座火车站。","label":"contradicted"}
+{"id":"en-18","lang":"en","premise":"The only assembly hall is downstairs.","claim":"The only assembly hall is upstairs.","label":"contradicted"}
+{"id":"zh-18","lang":"zh","premise":"唯一的礼堂在楼下。","claim":"唯一的礼堂在楼上。","label":"contradicted"}
+{"id":"en-19","lang":"en","premise":"Paper applications are not accepted.","claim":"Paper applications are accepted.","label":"contradicted"}
+{"id":"zh-19","lang":"zh","premise":"不接受纸质申请。","claim":"接受纸质申请。","label":"contradicted"}
+{"id":"en-20","lang":"en","premise":"The standard fee is $25.","claim":"The standard fee is $52.","label":"contradicted"}
+{"id":"zh-20","lang":"zh","premise":"标准费用为 25 元。","claim":"标准费用为 52 元。","label":"contradicted"}
+{"id":"en-21","lang":"en","premise":"Animals are forbidden inside the gallery.","claim":"Dogs are allowed inside the gallery.","label":"contradicted"}
+{"id":"zh-21","lang":"zh","premise":"美术馆内禁止动物入内。","claim":"美术馆允许狗入内。","label":"contradicted"}
+{"id":"en-22","lang":"en","premise":"The minimum age for entry is 16.","claim":"The minimum age for entry is 18.","label":"contradicted"}
+{"id":"zh-22","lang":"zh","premise":"入场最低年龄是 16 岁。","claim":"入场最低年龄是 18 岁。","label":"contradicted"}
+{"id":"en-23","lang":"en","premise":"The only departure is scheduled for Tuesday.","claim":"The only departure is scheduled for Wednesday.","label":"contradicted"}
+{"id":"zh-23","lang":"zh","premise":"唯一的班次安排在周二出发。","claim":"唯一的班次安排在周三出发。","label":"contradicted"}
+{"id":"en-24","lang":"en","premise":"The competition was cancelled.","claim":"The competition took place as planned.","label":"contradicted"}
+{"id":"zh-24","lang":"zh","premise":"比赛已被取消。","claim":"比赛如期举行。","label":"contradicted"}
+{"id":"en-25","lang":"en","premise":"The ticket office sells round-trip passes.","claim":"Round-trip passes are discounted.","label":"insufficient"}
+{"id":"zh-25","lang":"zh","premise":"售票处出售往返票。","claim":"往返票有折扣。","label":"insufficient"}
+{"id":"en-26","lang":"en","premise":"New users can create a profile.","claim":"A new user can create three profiles.","label":"insufficient"}
+{"id":"zh-26","lang":"zh","premise":"新用户可以创建个人档案。","claim":"每位新用户可以创建三份个人档案。","label":"insufficient"}
+{"id":"en-27","lang":"en","premise":"The west room contains a piano.","claim":"The east room contains a piano.","label":"insufficient"}
+{"id":"zh-27","lang":"zh","premise":"西侧的房间有一架钢琴。","claim":"东侧的房间有一架钢琴。","label":"insufficient"}
+{"id":"en-28","lang":"en","premise":"Rain is expected on Thursday.","claim":"It will rain on Friday.","label":"insufficient"}
+{"id":"zh-28","lang":"zh","premise":"预计周四会下雨。","claim":"周五会下雨。","label":"insufficient"}
+{"id":"en-29","lang":"en","premise":"The conference is held in May.","claim":"The conference is held in May every year.","label":"insufficient"}
+{"id":"zh-29","lang":"zh","premise":"会议在五月举行。","claim":"会议每年五月举行。","label":"insufficient"}
+{"id":"en-30","lang":"en","premise":"Parents can buy passes starting in March.","claim":"Teachers can buy passes starting in March.","label":"insufficient"}
+{"id":"zh-30","lang":"zh","premise":"家长从三月起可以购买通票。","claim":"教师从三月起可以购买通票。","label":"insufficient"}
+{"id":"en-31","lang":"en","premise":"The application supports text import.","claim":"The application supports image export.","label":"insufficient"}
+{"id":"zh-31","lang":"zh","premise":"应用支持导入文本。","claim":"应用支持导出图片。","label":"insufficient"}
+{"id":"en-32","lang":"en","premise":"Service includes email support.","claim":"Service includes email and telephone support.","label":"insufficient"}
+{"id":"zh-32","lang":"zh","premise":"服务包含邮件支持。","claim":"服务包含邮件和电话支持。","label":"insufficient"}
+{"id":"en-33","lang":"en","premise":"Route 2 serves the museum.","claim":"Route 3 serves the museum.","label":"insufficient"}
+{"id":"zh-33","lang":"zh","premise":"2 路公交车经过博物馆。","claim":"3 路公交车经过博物馆。","label":"insufficient"}
+{"id":"en-34","lang":"en","premise":"Some exhibits are interactive.","claim":"All exhibits are interactive.","label":"insufficient"}
+{"id":"zh-34","lang":"zh","premise":"部分展品可以互动。","claim":"所有展品都可以互动。","label":"insufficient"}
+{"id":"en-35","lang":"en","premise":"The main gate opens at 8 am.","claim":"The main gate closes at 8 pm.","label":"insufficient"}
+{"id":"zh-35","lang":"zh","premise":"正门早上 8 点开放。","claim":"正门晚上 8 点关闭。","label":"insufficient"}
+{"id":"en-36","lang":"en","premise":"The subscription includes cloud backups.","claim":"Cloud backups are kept for 60 days.","label":"insufficient"}
+{"id":"zh-36","lang":"zh","premise":"订阅服务包含云备份。","claim":"云备份会保留 60 天。","label":"insufficient"}

@@ -1,0 +1,466 @@
+{
+  "model": "minilm",
+  "top_k": 5,
+  "summary": {
+    "cases": 8,
+    "claims": 25,
+    "with_evidence": 21,
+    "source_retrieved": 21,
+    "verdict_correct": 22,
+    "attribution_correct": 22,
+    "both_correct": 21,
+    "false_verified": 0
+  },
+  "rows": [
+    {
+      "case": "rail-zh",
+      "claim": 1,
+      "expected": {
+        "verdict": "supported",
+        "attribution": "misattributed",
+        "evidence": "A"
+      },
+      "predicted": {
+        "verdict": "supported",
+        "attribution": "misattributed"
+      },
+      "source_ids": [
+        "A",
+        "B",
+        "F"
+      ]
+    },
+    {
+      "case": "rail-zh",
+      "claim": 2,
+      "expected": {
+        "verdict": "contradicted",
+        "attribution": "unverified",
+        "evidence": "B"
+      },
+      "predicted": {
+        "verdict": "contradicted",
+        "attribution": "unverified"
+      },
+      "source_ids": [
+        "A",
+        "B",
+        "F"
+      ]
+    },
+    {
+      "case": "rail-zh",
+      "claim": 3,
+      "expected": {
+        "verdict": "insufficient",
+        "attribution": "unverified",
+        "evidence": null
+      },
+      "predicted": {
+        "verdict": "insufficient",
+        "attribution": "unverified"
+      },
+      "source_ids": [
+        "A",
+        "B",
+        "F"
+      ]
+    },
+    {
+      "case": "library-en",
+      "claim": 1,
+      "expected": {
+        "verdict": "supported",
+        "attribution": "verified",
+        "evidence": "guide"
+      },
+      "predicted": {
+        "verdict": "supported",
+        "attribution": "verified"
+      },
+      "source_ids": [
+        "fees",
+        "guide",
+        "news"
+      ]
+    },
+    {
+      "case": "library-en",
+      "claim": 2,
+      "expected": {
+        "verdict": "disputed",
+        "attribution": "unverified",
+        "evidence": "guide"
+      },
+      "predicted": {
+        "verdict": "disputed",
+        "attribution": "unverified"
+      },
+      "source_ids": [
+        "fees",
+        "guide",
+        "news"
+      ]
+    },
+    {
+      "case": "library-en",
+      "claim": 3,
+      "expected": {
+        "verdict": "supported",
+        "attribution": "verified",
+        "evidence": "fees"
+      },
+      "predicted": {
+        "verdict": "supported",
+        "attribution": "verified"
+      },
+      "source_ids": [
+        "fees",
+        "guide",
+        "news"
+      ]
+    },
+    {
+      "case": "cloud-zh",
+      "claim": 1,
+      "expected": {
+        "verdict": "supported",
+        "attribution": "verified",
+        "evidence": "b"
+      },
+      "predicted": {
+        "verdict": "supported",
+        "attribution": "misattributed"
+      },
+      "source_ids": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    {
+      "case": "cloud-zh",
+      "claim": 2,
+      "expected": {
+        "verdict": "insufficient",
+        "attribution": "unverified",
+        "evidence": null
+      },
+      "predicted": {
+        "verdict": "insufficient",
+        "attribution": "unverified"
+      },
+      "source_ids": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    {
+      "case": "cloud-zh",
+      "claim": 3,
+      "expected": {
+        "verdict": "supported",
+        "attribution": "verified",
+        "evidence": "c"
+      },
+      "predicted": {
+        "verdict": "supported",
+        "attribution": "verified"
+      },
+      "source_ids": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    {
+      "case": "cloud-zh",
+      "claim": 4,
+      "expected": {
+        "verdict": "insufficient",
+        "attribution": "unknown",
+        "evidence": null
+      },
+      "predicted": {
+        "verdict": "insufficient",
+        "attribution": "unknown"
+      },
+      "source_ids": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    {
+      "case": "course-en",
+      "claim": 1,
+      "expected": {
+        "verdict": "supported",
+        "attribution": "verified",
+        "evidence": "cost"
+      },
+      "predicted": {
+        "verdict": "insufficient",
+        "attribution": "unverified"
+      },
+      "source_ids": [
+        "access",
+        "cost",
+        "syllabus"
+      ]
+    },
+    {
+      "case": "course-en",
+      "claim": 2,
+      "expected": {
+        "verdict": "contradicted",
+        "attribution": "unverified",
+        "evidence": "access"
+      },
+      "predicted": {
+        "verdict": "insufficient",
+        "attribution": "unverified"
+      },
+      "source_ids": [
+        "access",
+        "cost",
+        "syllabus"
+      ]
+    },
+    {
+      "case": "course-en",
+      "claim": 3,
+      "expected": {
+        "verdict": "supported",
+        "attribution": "unknown",
+        "evidence": "syllabus"
+      },
+      "predicted": {
+        "verdict": "supported",
+        "attribution": "unknown"
+      },
+      "source_ids": [
+        "access",
+        "cost",
+        "syllabus"
+      ]
+    },
+    {
+      "case": "bakery-zh",
+      "claim": 1,
+      "expected": {
+        "verdict": "supported",
+        "attribution": "partial",
+        "evidence": "A"
+      },
+      "predicted": {
+        "verdict": "supported",
+        "attribution": "partial"
+      },
+      "source_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "case": "bakery-zh",
+      "claim": 2,
+      "expected": {
+        "verdict": "supported",
+        "attribution": "uncited",
+        "evidence": "B"
+      },
+      "predicted": {
+        "verdict": "supported",
+        "attribution": "uncited"
+      },
+      "source_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "case": "bakery-zh",
+      "claim": 3,
+      "expected": {
+        "verdict": "insufficient",
+        "attribution": "unverified",
+        "evidence": null
+      },
+      "predicted": {
+        "verdict": "insufficient",
+        "attribution": "unverified"
+      },
+      "source_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "case": "bike-en",
+      "claim": 1,
+      "expected": {
+        "verdict": "supported",
+        "attribution": "verified",
+        "evidence": "terms"
+      },
+      "predicted": {
+        "verdict": "supported",
+        "attribution": "verified"
+      },
+      "source_ids": [
+        "faq",
+        "hours",
+        "terms"
+      ]
+    },
+    {
+      "case": "bike-en",
+      "claim": 2,
+      "expected": {
+        "verdict": "supported",
+        "attribution": "uncited",
+        "evidence": "terms"
+      },
+      "predicted": {
+        "verdict": "supported",
+        "attribution": "uncited"
+      },
+      "source_ids": [
+        "faq",
+        "hours",
+        "terms"
+      ]
+    },
+    {
+      "case": "bike-en",
+      "claim": 3,
+      "expected": {
+        "verdict": "contradicted",
+        "attribution": "unverified",
+        "evidence": "hours"
+      },
+      "predicted": {
+        "verdict": "contradicted",
+        "attribution": "unverified"
+      },
+      "source_ids": [
+        "faq",
+        "hours",
+        "terms"
+      ]
+    },
+    {
+      "case": "archive-zh",
+      "claim": 1,
+      "expected": {
+        "verdict": "disputed",
+        "attribution": "unverified",
+        "evidence": "A"
+      },
+      "predicted": {
+        "verdict": "disputed",
+        "attribution": "unverified"
+      },
+      "source_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "case": "archive-zh",
+      "claim": 2,
+      "expected": {
+        "verdict": "supported",
+        "attribution": "verified",
+        "evidence": "C"
+      },
+      "predicted": {
+        "verdict": "supported",
+        "attribution": "verified"
+      },
+      "source_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "case": "archive-zh",
+      "claim": 3,
+      "expected": {
+        "verdict": "supported",
+        "attribution": "verified",
+        "evidence": "B"
+      },
+      "predicted": {
+        "verdict": "insufficient",
+        "attribution": "unverified"
+      },
+      "source_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "case": "release-en",
+      "claim": 1,
+      "expected": {
+        "verdict": "supported",
+        "attribution": "verified",
+        "evidence": "r1"
+      },
+      "predicted": {
+        "verdict": "supported",
+        "attribution": "verified"
+      },
+      "source_ids": [
+        "r1",
+        "r2",
+        "web"
+      ]
+    },
+    {
+      "case": "release-en",
+      "claim": 2,
+      "expected": {
+        "verdict": "contradicted",
+        "attribution": "unverified",
+        "evidence": "web"
+      },
+      "predicted": {
+        "verdict": "contradicted",
+        "attribution": "unverified"
+      },
+      "source_ids": [
+        "r1",
+        "r2",
+        "web"
+      ]
+    },
+    {
+      "case": "release-en",
+      "claim": 3,
+      "expected": {
+        "verdict": "contradicted",
+        "attribution": "unverified",
+        "evidence": "r2"
+      },
+      "predicted": {
+        "verdict": "contradicted",
+        "attribution": "unverified"
+      },
+      "source_ids": [
+        "r1",
+        "r2",
+        "web"
+      ]
+    }
+  ]
+}

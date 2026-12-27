@@ -1,0 +1,453 @@
+{
+  "model": "rules",
+  "top_k": 5,
+  "summary": {
+    "cases": 6,
+    "claims": 24,
+    "with_evidence": 20,
+    "source_retrieved": 20,
+    "verdict_correct": 20,
+    "attribution_correct": 22,
+    "both_correct": 20,
+    "false_verified": 0
+  },
+  "rows": [
+    {
+      "case": "voice-notes",
+      "claim": 1,
+      "expected": {
+        "verdict": "supported",
+        "attribution": "verified",
+        "evidence": "guide"
+      },
+      "predicted": {
+        "verdict": "insufficient",
+        "attribution": "unverified"
+      },
+      "source_ids": [
+        "guide",
+        "price",
+        "privacy"
+      ]
+    },
+    {
+      "case": "voice-notes",
+      "claim": 2,
+      "expected": {
+        "verdict": "contradicted",
+        "attribution": "unverified",
+        "evidence": "privacy"
+      },
+      "predicted": {
+        "verdict": "contradicted",
+        "attribution": "unverified"
+      },
+      "source_ids": [
+        "guide",
+        "price",
+        "privacy"
+      ]
+    },
+    {
+      "case": "voice-notes",
+      "claim": 3,
+      "expected": {
+        "verdict": "supported",
+        "attribution": "misattributed",
+        "evidence": "guide"
+      },
+      "predicted": {
+        "verdict": "supported",
+        "attribution": "misattributed"
+      },
+      "source_ids": [
+        "guide",
+        "price",
+        "privacy"
+      ]
+    },
+    {
+      "case": "voice-notes",
+      "claim": 4,
+      "expected": {
+        "verdict": "insufficient",
+        "attribution": "unverified",
+        "evidence": null
+      },
+      "predicted": {
+        "verdict": "insufficient",
+        "attribution": "unverified"
+      },
+      "source_ids": [
+        "guide",
+        "price",
+        "privacy"
+      ]
+    },
+    {
+      "case": "city-map",
+      "claim": 1,
+      "expected": {
+        "verdict": "disputed",
+        "attribution": "unverified",
+        "evidence": "A"
+      },
+      "predicted": {
+        "verdict": "disputed",
+        "attribution": "unverified"
+      },
+      "source_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "case": "city-map",
+      "claim": 2,
+      "expected": {
+        "verdict": "supported",
+        "attribution": "partial",
+        "evidence": "A"
+      },
+      "predicted": {
+        "verdict": "supported",
+        "attribution": "partial"
+      },
+      "source_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "case": "city-map",
+      "claim": 3,
+      "expected": {
+        "verdict": "supported",
+        "attribution": "uncited",
+        "evidence": "B"
+      },
+      "predicted": {
+        "verdict": "supported",
+        "attribution": "uncited"
+      },
+      "source_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "case": "city-map",
+      "claim": 4,
+      "expected": {
+        "verdict": "insufficient",
+        "attribution": "unverified",
+        "evidence": null
+      },
+      "predicted": {
+        "verdict": "insufficient",
+        "attribution": "unverified"
+      },
+      "source_ids": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "case": "makerspace",
+      "claim": 1,
+      "expected": {
+        "verdict": "supported",
+        "attribution": "verified",
+        "evidence": "rules"
+      },
+      "predicted": {
+        "verdict": "supported",
+        "attribution": "verified"
+      },
+      "source_ids": [
+        "book",
+        "rules",
+        "tour"
+      ]
+    },
+    {
+      "case": "makerspace",
+      "claim": 2,
+      "expected": {
+        "verdict": "contradicted",
+        "attribution": "unverified",
+        "evidence": "book"
+      },
+      "predicted": {
+        "verdict": "insufficient",
+        "attribution": "unverified"
+      },
+      "source_ids": [
+        "book",
+        "rules",
+        "tour"
+      ]
+    },
+    {
+      "case": "makerspace",
+      "claim": 3,
+      "expected": {
+        "verdict": "contradicted",
+        "attribution": "unverified",
+        "evidence": "book"
+      },
+      "predicted": {
+        "verdict": "contradicted",
+        "attribution": "unverified"
+      },
+      "source_ids": [
+        "book",
+        "rules",
+        "tour"
+      ]
+    },
+    {
+      "case": "makerspace",
+      "claim": 4,
+      "expected": {
+        "verdict": "supported",
+        "attribution": "unknown",
+        "evidence": "tour"
+      },
+      "predicted": {
+        "verdict": "supported",
+        "attribution": "unknown"
+      },
+      "source_ids": [
+        "book",
+        "rules",
+        "tour"
+      ]
+    },
+    {
+      "case": "model-hub",
+      "claim": 1,
+      "expected": {
+        "verdict": "supported",
+        "attribution": "verified",
+        "evidence": "api"
+      },
+      "predicted": {
+        "verdict": "supported",
+        "attribution": "verified"
+      },
+      "source_ids": [
+        "api",
+        "free",
+        "paid"
+      ]
+    },
+    {
+      "case": "model-hub",
+      "claim": 2,
+      "expected": {
+        "verdict": "supported",
+        "attribution": "misattributed",
+        "evidence": "free"
+      },
+      "predicted": {
+        "verdict": "supported",
+        "attribution": "misattributed"
+      },
+      "source_ids": [
+        "card",
+        "free",
+        "paid"
+      ]
+    },
+    {
+      "case": "model-hub",
+      "claim": 3,
+      "expected": {
+        "verdict": "supported",
+        "attribution": "misattributed",
+        "evidence": "paid"
+      },
+      "predicted": {
+        "verdict": "supported",
+        "attribution": "misattributed"
+      },
+      "source_ids": [
+        "api",
+        "free",
+        "paid"
+      ]
+    },
+    {
+      "case": "model-hub",
+      "claim": 4,
+      "expected": {
+        "verdict": "insufficient",
+        "attribution": "unverified",
+        "evidence": null
+      },
+      "predicted": {
+        "verdict": "insufficient",
+        "attribution": "unverified"
+      },
+      "source_ids": [
+        "card",
+        "free",
+        "paid"
+      ]
+    },
+    {
+      "case": "lab-data",
+      "claim": 1,
+      "expected": {
+        "verdict": "supported",
+        "attribution": "verified",
+        "evidence": "terms"
+      },
+      "predicted": {
+        "verdict": "supported",
+        "attribution": "verified"
+      },
+      "source_ids": [
+        "file",
+        "news",
+        "terms"
+      ]
+    },
+    {
+      "case": "lab-data",
+      "claim": 2,
+      "expected": {
+        "verdict": "contradicted",
+        "attribution": "unverified",
+        "evidence": "terms"
+      },
+      "predicted": {
+        "verdict": "insufficient",
+        "attribution": "unverified"
+      },
+      "source_ids": [
+        "file",
+        "news",
+        "terms"
+      ]
+    },
+    {
+      "case": "lab-data",
+      "claim": 3,
+      "expected": {
+        "verdict": "supported",
+        "attribution": "verified",
+        "evidence": "file"
+      },
+      "predicted": {
+        "verdict": "supported",
+        "attribution": "verified"
+      },
+      "source_ids": [
+        "file",
+        "news",
+        "terms"
+      ]
+    },
+    {
+      "case": "lab-data",
+      "claim": 4,
+      "expected": {
+        "verdict": "supported",
+        "attribution": "verified",
+        "evidence": "file"
+      },
+      "predicted": {
+        "verdict": "supported",
+        "attribution": "verified"
+      },
+      "source_ids": [
+        "file",
+        "news",
+        "terms"
+      ]
+    },
+    {
+      "case": "sensors",
+      "claim": 1,
+      "expected": {
+        "verdict": "contradicted",
+        "attribution": "unverified",
+        "evidence": "device"
+      },
+      "predicted": {
+        "verdict": "contradicted",
+        "attribution": "unverified"
+      },
+      "source_ids": [
+        "board",
+        "device",
+        "devices",
+        "log"
+      ]
+    },
+    {
+      "case": "sensors",
+      "claim": 2,
+      "expected": {
+        "verdict": "supported",
+        "attribution": "misattributed",
+        "evidence": "board"
+      },
+      "predicted": {
+        "verdict": "supported",
+        "attribution": "misattributed"
+      },
+      "source_ids": [
+        "board",
+        "device",
+        "devices",
+        "log",
+        "notice",
+        "team"
+      ]
+    },
+    {
+      "case": "sensors",
+      "claim": 3,
+      "expected": {
+        "verdict": "supported",
+        "attribution": "verified",
+        "evidence": "board"
+      },
+      "predicted": {
+        "verdict": "insufficient",
+        "attribution": "unverified"
+      },
+      "source_ids": [
+        "board",
+        "devices",
+        "log",
+        "team"
+      ]
+    },
+    {
+      "case": "sensors",
+      "claim": 4,
+      "expected": {
+        "verdict": "insufficient",
+        "attribution": "uncited",
+        "evidence": null
+      },
+      "predicted": {
+        "verdict": "insufficient",
+        "attribution": "uncited"
+      },
+      "source_ids": [
+        "board",
+        "device",
+        "notice"
+      ]
+    }
+  ]
+}

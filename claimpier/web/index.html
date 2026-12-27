@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f5f7fa" />
+    <title>ClaimPier</title>
+    <link rel="icon" href="/mark.svg" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrap topbar-inner">
+        <div class="wordmark"><img src="/mark.svg" width="36" height="36" alt="" />ClaimPier</div>
+        <nav id="tabs" data-label="nav">
+          <button data-page="workbench">
+            <i data-icon="panels"></i><span data-t="workbench"></span>
+          </button>
+          <button data-page="batch"><i data-icon="layers"></i><span data-t="batch"></span></button>
+          <button data-page="guide"><i data-icon="code"></i><span data-t="guide"></span></button>
+        </nav>
+        <div class="top-actions">
+          <div id="engine" class="engine"><i class="led"></i><span>CPU</span></div>
+          <div class="popup">
+            <button id="language" class="btn ghost" data-menu="languages" aria-expanded="false">
+              <i data-icon="globe"></i><span></span>
+            </button>
+            <div id="languages" class="menu" hidden>
+              <button data-locale="zh-TW" lang="zh-TW">繁體中文</button>
+              <button data-locale="zh" lang="zh-CN">简体中文</button>
+              <button data-locale="en" lang="en">English</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <section id="workbench" class="page">
+        <div class="page-title">
+          <div>
+            <h1 data-t="title"></h1>
+            <p data-t="intro"></p>
+          </div>
+          <div class="actions">
+            <div class="popup">
+              <button class="btn" data-menu="sample-menu" aria-expanded="false">
+                <i data-icon="book"></i><span data-t="samples"></span><i data-icon="down"></i>
+              </button>
+              <div id="sample-menu" class="menu" hidden></div>
+            </div>
+            <button class="btn" id="import">
+              <i data-icon="upload"></i><span data-t="import"></span>
+            </button>
+            <input type="file" accept=".json,application/json" id="input-file" hidden />
+            <button class="btn" id="new"><i data-icon="plus"></i><span data-t="new"></span></button>
+          </div>
+        </div>
+        <div class="workspace">
+          <div class="panel input-panel">
+            <div class="input-head">
+              <h2><i data-icon="message"></i><label for="answer" data-t="answer"></label></h2>
+              <span class="counter" id="length"></span>
+            </div>
+            <textarea
+              id="answer"
+              spellcheck="false"
+              autocomplete="off"
+              data-placeholder="typeAnswer"
+            ></textarea>
+            <div class="input-note"><i data-icon="info"></i><span data-t="citeHint"></span></div>
+            <div class="source-head">
+              <h2>
+                <i data-icon="folder"></i><span data-t="sources"></span
+                ><span id="source-count" class="count"></span>
+              </h2>
+              <div class="popup">
+                <button class="text-btn" data-menu="add-menu" aria-expanded="false">
+                  <i data-icon="plus"></i><span data-t="add"></span>
+                </button>
+                <div class="menu" id="add-menu" hidden>
+                  <button id="add"><i data-icon="edit"></i><span data-t="paste"></span></button>
+                  <button id="add-files">
+                    <i data-icon="upload"></i><span data-t="readDocs"></span>
+                  </button>
+                </div>
+              </div>
+              <input
+                type="file"
+                accept=".txt,.md,text/plain,text/markdown"
+                id="doc-files"
+                hidden
+                multiple
+              />
+            </div>
+            <div id="source-list"></div>
+            <button id="run" class="btn primary" disabled>
+              <i data-icon="scan"></i><span data-t="run"></span><kbd>Ctrl ↵</kbd>
+            </button>
+            <div class="privacy"><i data-icon="lock"></i><span data-t="local"></span></div>
+          </div>
+          <section class="panel report" id="report" aria-labelledby="report-title">
+            <div class="result-head">
+              <h2 id="report-title" tabindex="-1">
+                <i data-icon="report"></i><span data-t="report"></span>
+              </h2>
+              <span id="elapsed"></span>
+              <div class="popup">
+                <button
+                  class="btn small"
+                  id="export"
+                  data-menu="export-menu"
+                  aria-expanded="false"
+                  disabled
+                >
+                  <i data-icon="download"></i><span data-t="export"></span><i data-icon="down"></i>
+                </button>
+                <div class="menu" id="export-menu" hidden>
+                  <button id="save-report">
+                    <i data-icon="braces"></i><span data-t="saveReport"></span>
+                  </button>
+                  <button id="save-markdown">
+                    <i data-icon="file"></i><span data-t="saveMd"></span>
+                  </button>
+                  <button id="save-case"><i data-icon="save"></i><span data-t="saveInput"></span></button>
+                </div>
+              </div>
+            </div>
+            <div id="result"></div>
+          </section>
+        </div>
+      </section>
+      <section id="batch" class="page" hidden></section>
+      <section id="guide" class="page" hidden></section>
+      <footer><span id="version">ClaimPier</span><span data-t="disclaimer"></span></footer>
+    </main>
+    <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+    <div id="toast" role="status" aria-live="polite" hidden></div>
+    <div class="visually-hidden" role="status" id="announce"></div>
+    <noscript>ClaimPier requires JavaScript.</noscript>
+  </body>
+</html>

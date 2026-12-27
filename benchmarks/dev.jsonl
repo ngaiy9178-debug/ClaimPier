@@ -1,0 +1,48 @@
+{"id":"en-01","lang":"en","premise":"A report can be downloaded as a CSV file.","claim":"You can download a CSV report.","label":"supported"}
+{"id":"zh-01","lang":"zh","premise":"报告可以下载为 CSV 文件。","claim":"用户可以下载 CSV 格式的报告。","label":"supported"}
+{"id":"en-02","lang":"en","premise":"The office is closed on Mondays.","claim":"The office does not open on Mondays.","label":"supported"}
+{"id":"zh-02","lang":"zh","premise":"办事处每周一闭门休息。","claim":"办事处星期一不对外开放。","label":"supported"}
+{"id":"en-03","lang":"en","premise":"The camera works without a network connection.","claim":"The camera can be used offline.","label":"supported"}
+{"id":"zh-03","lang":"zh","premise":"相机无需联网即可工作。","claim":"相机支持离线使用。","label":"supported"}
+{"id":"en-04","lang":"en","premise":"Entry is free for residents.","claim":"Residents do not have to pay for admission.","label":"supported"}
+{"id":"zh-04","lang":"zh","premise":"本地居民可以免费入场。","claim":"当地居民入场不用付费。","label":"supported"}
+{"id":"en-05","lang":"en","premise":"All public workshops are held online.","claim":"The public workshops take place on the internet.","label":"supported"}
+{"id":"zh-05","lang":"zh","premise":"所有公开的工作坊都是线上举办。","claim":"公开工作坊在网上举行。","label":"supported"}
+{"id":"en-06","lang":"en","premise":"The service is available in English and Spanish.","claim":"The service is offered in Spanish.","label":"supported"}
+{"id":"zh-06","lang":"zh","premise":"该服务提供英语和西班牙语版本。","claim":"该服务支持西班牙语。","label":"supported"}
+{"id":"en-07","lang":"en","premise":"Python 3.12 is required.","claim":"Python 3.12 is required.","label":"supported"}
+{"id":"zh-07","lang":"zh","premise":"必须使用 Python 3.12。","claim":"必须使用 Python 3.12。","label":"supported"}
+{"id":"en-08","lang":"en","premise":"A pass lasts for 30 days after activation.","claim":"An activated pass is valid for 30 days.","label":"supported"}
+{"id":"zh-08","lang":"zh","premise":"通行证激活后有效期为 30 天。","claim":"通行证激活后可以使用 30 天。","label":"supported"}
+{"id":"en-09","lang":"en","premise":"The gate closes at 8 pm.","claim":"The gate closes at 6 pm.","label":"contradicted"}
+{"id":"zh-09","lang":"zh","premise":"大门在晚上 8 点关闭。","claim":"大门在晚上 6 点关闭。","label":"contradicted"}
+{"id":"en-10","lang":"en","premise":"The tool never sends telemetry.","claim":"The tool sends telemetry.","label":"contradicted"}
+{"id":"zh-10","lang":"zh","premise":"工具从不上传遥测数据。","claim":"工具会上传遥测数据。","label":"contradicted"}
+{"id":"en-11","lang":"en","premise":"You need a ticket to board.","claim":"Boarding does not require a ticket.","label":"contradicted"}
+{"id":"zh-11","lang":"zh","premise":"乘车必须买票。","claim":"乘车不需要车票。","label":"contradicted"}
+{"id":"en-12","lang":"en","premise":"Guests may not bring pets.","claim":"Guests are allowed to bring pets.","label":"contradicted"}
+{"id":"zh-12","lang":"zh","premise":"客人不得携带宠物。","claim":"客人可以携带宠物。","label":"contradicted"}
+{"id":"en-13","lang":"en","premise":"The sole office is in Berlin.","claim":"The sole office is in Seoul.","label":"contradicted"}
+{"id":"zh-13","lang":"zh","premise":"唯一的办公室设在柏林。","claim":"唯一的办公室设在首尔。","label":"contradicted"}
+{"id":"en-14","lang":"en","premise":"The logs are deleted after 14 days.","claim":"The logs are deleted after 30 days.","label":"contradicted"}
+{"id":"zh-14","lang":"zh","premise":"日志在 14 天后删除。","claim":"日志在 30 天后删除。","label":"contradicted"}
+{"id":"en-15","lang":"en","premise":"The archive is read-only.","claim":"The archive can be edited.","label":"contradicted"}
+{"id":"zh-15","lang":"zh","premise":"该档案只能读取。","claim":"该档案可以编辑。","label":"contradicted"}
+{"id":"en-16","lang":"en","premise":"The plan includes unlimited storage.","claim":"The plan limits storage to 2 GB.","label":"contradicted"}
+{"id":"zh-16","lang":"zh","premise":"该方案提供无限存储空间。","claim":"该方案的存储上限为 2 GB。","label":"contradicted"}
+{"id":"en-17","lang":"en","premise":"The store sells blue mugs.","claim":"The store also sells yellow mugs.","label":"insufficient"}
+{"id":"zh-17","lang":"zh","premise":"商店出售蓝色杯子。","claim":"商店也出售黄色杯子。","label":"insufficient"}
+{"id":"en-18","lang":"en","premise":"The documentation is available online.","claim":"The documentation is free.","label":"insufficient"}
+{"id":"zh-18","lang":"zh","premise":"文档可以在线阅读。","claim":"文档可以免费阅读。","label":"insufficient"}
+{"id":"en-19","lang":"en","premise":"Visitors should book in advance.","claim":"The booking fee is refundable.","label":"insufficient"}
+{"id":"zh-19","lang":"zh","premise":"建议游客提前预约。","claim":"预约费用可以退还。","label":"insufficient"}
+{"id":"en-20","lang":"en","premise":"The studio has a recording booth.","claim":"The studio is open on Sunday.","label":"insufficient"}
+{"id":"zh-20","lang":"zh","premise":"工作室有录音间。","claim":"工作室周日对外开放。","label":"insufficient"}
+{"id":"en-21","lang":"en","premise":"The free plan includes 500 requests.","claim":"The team plan includes 500 requests.","label":"insufficient"}
+{"id":"zh-21","lang":"zh","premise":"免费版包含 500 次请求。","claim":"团队版包含 500 次请求。","label":"insufficient"}
+{"id":"en-22","lang":"en","premise":"The box contains at least 5 cards.","claim":"The box contains exactly 8 cards.","label":"insufficient"}
+{"id":"zh-22","lang":"zh","premise":"盒子里至少有 5 张卡片。","claim":"盒子里正好有 8 张卡片。","label":"insufficient"}
+{"id":"en-23","lang":"en","premise":"A library card lets you borrow books.","claim":"A library card lets you print for free.","label":"insufficient"}
+{"id":"zh-23","lang":"zh","premise":"有借书证可以借书。","claim":"有借书证可以免费打印。","label":"insufficient"}
+{"id":"en-24","lang":"en","premise":"Rina is a software developer.","claim":"Rina works remotely.","label":"insufficient"}
+{"id":"zh-24","lang":"zh","premise":"小宁是一名软件开发者。","claim":"小宁远程办公。","label":"insufficient"}

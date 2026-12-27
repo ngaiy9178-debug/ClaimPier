@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claimpier"
+version = "1.0.0"
+description = "Local claim-level grounding and citation audits for RAG answers"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY.md"]
+requires-python = ">=3.10"
+authors = [{name = "ClaimPier contributors"}]
+keywords = ["rag", "nli", "citations", "evaluation", "onnx"]
+dependencies = [
+    "numpy>=1.24,<3",
+    "onnxruntime>=1.18,<2",
+    "tokenizers>=0.20,<0.24",
+]
+
+[project.scripts]
+claimpier = "claimpier.cli:main"
+
+[tool.setuptools]
+packages = ["claimpier", "claimpier.web"]
+include-package-data = false
+
+[tool.setuptools.package-data]
+"claimpier.web" = ["*.html", "*.svg", "*.css", "*.js", "*.json"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP", "B", "SIM"]
